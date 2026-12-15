@@ -28,8 +28,8 @@ github.com/mattn/go-runewidth v0.0.31 h1:1oCV4ReTlosDBc6rYRw5cL8S/4y8iv5oRl4SJ5I
 github.com/mattn/go-runewidth v0.0.31/go.mod h1:3qAiGCV4Koz/yuveO58qUefmUTRm8r0IGEXZ9jeHp/8=
 github.com/nicksnyder/go-i18n/v2 v2.7.0 h1:oiVQUmuCeNggvm/fUVb6/R0aP82BDVphZnmVHwut+J0=
 github.com/nicksnyder/go-i18n/v2 v2.7.0/go.mod h1:ZMYiWg8ndQSGNk4zbzbyJjrrVjQjuQ8pERFrnBik+c8=
-github.com/roffe/fyne/v2 v2.0.0-20261212174045-97e61d70352c h1:9GEbZyDtehOXl7N8ArAGQEhpQWezLk4EqH9IAYR18WQ=
-github.com/roffe/fyne/v2 v2.0.0-20261212174045-97e61d70352c/go.mod h1:dY40A5pYRARONfcB6xYbZWVdyOvALzC/8LUxiKTOJho=
+github.com/roffe/fyne/v2 v2.0.0-20261215123803-0556ae8f2f50 h1:cKXnqpI91PzqESCbP+mPWp8BR/Rg6VkyJN4wh9apZ9o=
+github.com/roffe/fyne/v2 v2.0.0-20261215123803-0556ae8f2f50/go.mod h1:dY40A5pYRARONfcB6xYbZWVdyOvALzC/8LUxiKTOJho=
 github.com/roffe/gowgpu v0.0.0-20261116233338-127a502404a1 h1:leTtJlLiyI5XTChgT1fNlI7RA6CyY+3YFeHyuAKOTJ4=
 github.com/roffe/gowgpu v0.0.0-20261116233338-127a502404a1/go.mod h1:syUFuoUzBCEVPhcOS6uGU/rUD0rBbJXcsp2YVhISqgQ=
 github.com/srwiley/oksvg v0.0.0-20221011165216-be6e8873101c h1:km8GpoQut05eY3GiYWEedbTT0qnSxrCjsVbb7yKY1KE=
