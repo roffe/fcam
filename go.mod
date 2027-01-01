@@ -30,6 +30,6 @@ require (
 	golang.org/x/text v0.44.0 // indirect
 )
 
-replace fyne.io/fyne/v2 => github.com/roffe/fyne/v2 v2.0.0-20261231194753-d5bf2a570f3d
+replace fyne.io/fyne/v2 => github.com/roffe/fyne/v2 v2.0.0-20270101145558-6e28dad46a9a
 
 replace github.com/go-gl/glfw/v3.4/glfw => github.com/roffe/glfw/v3.4/glfw v0.1.0-pre.2.0.20261021211529-a7e7690b3fbc
